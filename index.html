@@ -32,15 +32,135 @@ dialog{max-height:90dvh;overflow:auto}dialog h2{margin-top:4px}
 @media(max-width:500px){.big .bar{justify-content:center}.big .bar button,.big .bar select{padding:6px}.big .hero{padding:15px}.big .balance{padding:10px;flex-wrap:wrap}.big .balance strong{font-size:1.4em}.big .box button{width:100%}.big .logo{font-size:1.18em}.big .bar>div:last-child{justify-content:center}.big nav button{min-height:54px}.big .tools button{width:100%}}
 .loggedOut nav,.loggedOut #role,.loggedOut .foot,.loggedOut #logout,.loggedOut #userLabel{display:none}
 .login{max-width:550px;margin:4vh auto;padding:clamp(16px,5vw,38px)}.login h1{margin-top:24px;font-size:1.65em}.login input{font-size:1.3em}.login button{width:100%;margin:5px 0}.trialCard{margin:18px 0;background:#fff4cc;border-color:#e4bd48}.trialCard h2{margin:9px 0}#account{display:flex;flex-wrap:wrap;align-items:center;gap:6px} .big #account{max-width:100%} .big .login h1{font-size:1.22em}.big .login input{font-size:1em}
+ 
+.map,.big .map{display:block;position:relative;min-height:390px;padding:0;isolation:isolate}
+.big .map{min-height:500px}
+.map button,.big .map button{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;margin:0;max-width:none;line-height:1.2;padding:10px 12px;font-weight:700}
+.map button.active{box-shadow:0 0 0 3px white,0 4px 12px #16463838}
+.map b,.big .map b{position:absolute;left:50%;top:90%;bottom:auto;transform:translate(-50%,-50%);white-space:nowrap}
+@media(max-width:400px){.big .map button{padding:9px 6px}.map button{font-size:15px}}
+#accountOpen{display:none}
+.big{--teal:#00695e;--ink:#123b38;--mint:#d7f2e9;--line:#d3e3de;--peach:#ffe4ae;color:var(--ink);background:#f5f8f6;letter-spacing:-.045em;line-height:1.48}
+.big :is(button,select,input,textarea){letter-spacing:-.045em;border:1.5px solid #abc6bf;padding:11px 16px;border-radius:16px}
+.big :is(.cta,.active){background:var(--teal);color:white;border-color:var(--teal)}
+.big :is(button,select):focus-visible{outline:4px solid #e48915;outline-offset:2px}
+.big button:active{transform:translateY(1px)}
+.big :is(h1,h2,h3){letter-spacing:-.06em;line-height:1.31;text-wrap:balance}
+.big .logo{letter-spacing:-.085em;font-weight:900;color:#004e45;white-space:nowrap}
+.big .logo i{background:#ffae40;box-shadow:inset -5px -5px #e78c25}
+.big .bar{width:min(1120px,92%);padding:15px 0;justify-content:space-between;gap:6px}
+.big #account{gap:7px;align-items:center}
+.big #account :is(#role,#logout,#userLabel){display:none}
+.big:not(.loggedOut) #accountOpen{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;min-height:52px;padding:6px;width:48px}
+.big #size{background:white;border-radius:30px;min-height:50px;padding:5px 14px;line-height:1.35}
+.big .ico{display:inline-block;flex-shrink:0;width:1.12em;height:1.12em;vertical-align:-.19em}
+.big .box,.big dialog{border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,30px);box-shadow:0 4px 12px #183f3506}
+.big .box.selected{border:2px solid var(--teal)}
+.big dialog{max-height:90dvh;max-width:min(94vw,670px)}
+.big dialog::backdrop{background:#102e2a88;backdrop-filter:blur(4px)}
+.big dialog button{margin:4px 0}
+.big .login{margin-top:2vh;max-width:650px}
+.big .login .logo{display:none}
+.big .login h1{margin-top:6px}
+.big .login label{font-weight:700}
+.big .login input{padding:14px 10px}
+.big .login p,.big main p{color:#385b56;line-height:1.51}
+.big main{width:min(1120px,92%);padding:16px 0 24px}
+.big .tag{background:#e3f3ed;color:#065c50;border-radius:10px;padding:4px 11px}
+.big .grid{gap:18px}
+.big main h2{margin:28px 0 14px}
+.big .box h2{margin:12px 0}
+.big .balance,.big .hero .balance{max-width:none;margin:0 0 20px;border-radius:18px;background:#ffde97;color:#423012;box-shadow:none;padding:10px 18px;gap:6px;min-height:75px}
+.big .balance span{display:flex;align-items:center;gap:10px}
+.big .balance strong{border-left:2px dashed #ae7f36;padding-left:18px;font-variant-numeric:tabular-nums}
+.big .hero{border-radius:26px;background:linear-gradient(133deg,#073e40,#066d62);padding:0;isolation:isolate;box-shadow:0 8px 22px #164d4012}
+.big .hero .intro{padding:26px 26px 0;position:relative;min-height:235px}
+.big .hero .intro small{color:#c6f3e6;margin-bottom:14px}
+.big .hero .intro h1{color:#fff;line-height:1.31;margin:0}
+.big .hero .intro>svg{display:block;width:49%;right:0;bottom:-1px;z-index:-1}
+.big .hero .wallet{padding:0 24px 24px}
+.big .hero .balance{margin:0 0 16px}
+.big .hero .ico{position:static;display:inline-block;width:1.14em;height:1.14em}
+.big .hero .pick{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:14px 20px;background:#fff;color:#034e46;border:0}
+.big .shortcuts{margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big .shortcuts button{background:white;border:1px solid var(--line);display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;padding:16px 4px;border-radius:21px;color:#12483f}
+.big .shortcuts .ico{background:var(--mint);color:var(--teal);width:2em;height:2em;padding:.42em;border-radius:100%}
+.big .shortcuts button:last-child .ico{background:#ffecd9;color:#964211}
+.big .shortcuts button:nth-child(3){grid-column:1/-1;flex-direction:row;justify-content:center}
+.big .tools.days{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.big .days button{min-width:0;padding:6px}
+.big .filterBox{background:white;border:1px solid var(--line);padding:16px 18px;border-radius:20px}
+.big .filterBox label{margin:0 0 12px;font-weight:700}
+.big .filterBox select{width:100%;margin-top:6px;color:#064f46;background:#f1f7f4}
+.big .filterBox button{width:100%}
+.big .trialCard{border:0;background:linear-gradient(115deg,#fff0cd,#ffe4ae);margin:12px 0 24px}
+.big .trialCard .tag{background:#fff8e6;color:#78410a}
+.big .trialCard button,.big .event button,.big .plans button{width:100%}
+.big .event{display:flex;flex-direction:column;align-items:flex-start}
+.big .event h3{margin:12px 0 6px}
+.big .event button{margin-top:auto}
+.big .event small{padding-bottom:17px}
+.big .event small b{color:#006459}
+.big .event .tag{background:transparent;color:#006459;padding:0}
+.big .event p{margin:0 0 6px}
+.big .plans{margin-top:22px}
+.big .plans .price{color:#00665b}
+.big .login button.cta,.big .event .cta,.big .plans button{background:var(--teal);color:white}
+.big nav{display:flex;flex-wrap:nowrap;justify-content:space-between;width:min(1120px,92%);background:white;gap:4px;border:1px solid var(--line);border-radius:20px;padding:6px}
+.big.loggedOut nav{display:none}
+.big nav button,.big nav button:not(.active){display:flex;gap:9px;justify-content:center;align-items:center;flex:1;border:0;border-radius:15px;padding:9px 5px;white-space:nowrap}
+.big nav button:not(.active){background:white;color:#43625d}
+.big nav .active{background:#d8f3e8;color:#005649}
+.big nav .short{display:none}
+.big .foot{margin-top:12px}
+.big button.proposal{border-color:#418d7d;color:#075f52}
+.big .map button:active{transform:translate(-50%,-50%)}
+@media(min-width:900px){
+.big .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.big .grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.big .hero .intro{min-height:165px}
+.big .hero .wallet{max-width:51%}
+.big .hero .intro>svg{bottom:-155px;width:48%}
+.big .shortcuts button{flex-direction:row;justify-content:center}
+.big .plans.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.big .filterBox{display:flex;align-items:end;gap:18px}.big .filterBox label{flex:1;margin:0}.big .filterBox button{width:auto}
+}
+@media(max-width:899px){
+.big:not(.loggedOut){padding-bottom:calc(105px + env(safe-area-inset-bottom))}
+.big nav{position:fixed;bottom:0;left:0;right:0;z-index:12;width:100%;border-radius:22px 22px 0 0;padding:8px 4px calc(8px + env(safe-area-inset-bottom));gap:0;box-shadow:0 -6px 24px #16373110}
+.big nav button,.big nav button:not(.active){min-width:0;flex-direction:column;gap:3px;line-height:1.24;padding:8px 0}
+.big nav .long{display:none}.big nav .short{display:inline}
+.big #msg{bottom:calc(106px + env(safe-area-inset-bottom))}
+.big .tools.days{grid-template-columns:repeat(4,1fr)}
+.big .hero .intro{min-height:clamp(223px,46vw,300px);padding:21px 19px 0}
+.big .hero .intro>svg{width:50%;max-width:340px}
+.big .hero .wallet{padding:0 16px 16px}
+.big .hero .intro small{margin-bottom:10px}
+.big main{padding:6px 0 20px}
+.big .map{min-height:435px}
+}
+@media(max-width:375px){.big .bar{width:95%}.big #size{padding:4px 9px}.big #account{gap:1px}.big .balance{padding:9px 12px}.big .balance strong{padding-left:10px}.big .balance span{gap:5px}.big .hero .intro{padding-left:16px}.big .hero .wallet{padding:0 12px 12px}}
+@media(max-width:350px){.big .hero .balance .ico{display:none}.big nav button .short{letter-spacing:-.1em}.big .shortcuts{grid-template-columns:1fr}.big .shortcuts button{flex-direction:row;justify-content:center}.big .bar .logo i{display:none}}
+.big .hero .intro>svg{mask-image:linear-gradient(to right,transparent,#000 29%);-webkit-mask-image:linear-gradient(to right,transparent,#000 29%)}
+.big .mapFilters{display:grid;grid-template-columns:auto auto;gap:7px;margin:18px 0}
+.big .mapFilters button{padding:8px 3px}
+.big .summary{padding:17px;background:#e1f1eb;border-radius:18px;line-height:1.55}
+.big .summary strong{display:block}
+.big .map{min-height:386px}
+.big .box.login hr{margin:22px 0}
+.big .box.login p{margin:14px 0}
+.big .box.login button{margin-bottom:8px}
+@media(min-width:900px){.big .hero .intro{min-height:184px}.big .hero .intro>svg{bottom:-197px}.big .hero .wallet{padding-bottom:28px}.big .hero .intro{padding-left:32px}.big .hero .wallet{padding-left:32px}}
+@media(max-width:360px){.big .mapFilters{grid-template-columns:1fr}}
 </style>
-<header class="bar"><div class="logo"><i></i>같이가게</div><small>광안리점　·　2027년 1월 체험판</small><div id="account"><span id="userLabel"></span><button id="logout" onclick="logout()">로그아웃</button><button id="size" onclick="size()">글자 크게</button> <select aria-label="역할 선택" onchange="switchRole(this.value)" id="role"><option>회원</option><option>가족</option><option>매니저</option></select></div></header>
+<header class="bar"><div class="logo"><i></i>같이가게</div><small>광안리점　·　2027년 1월 체험판</small><div id="account"><span id="userLabel"></span><button id="logout" onclick="logout()">로그아웃</button><button id="size" onclick="size()">글자 크게</button> <button id="accountOpen" aria-label="내 계정 및 역할 선택" onclick="accountPanel()"></button><select aria-label="역할 선택" onchange="switchRole(this.value)" id="role"><option>회원</option><option>가족</option><option>매니저</option></select></div></header>
 <nav></nav><main></main><div class="foot">광안리점 · 2027년 1월 가상 데이터<br>체험판 · 유료 결제는 시뮬레이션입니다. <span id="footText">시연 기록은 이 브라우저에만 저장됩니다.</span><br><button onclick="reset()">처음부터 체험</button></div>
 <dialog id="dlg"></dialog><div role="status" hidden id="msg"></div>
 <template id="art"><svg viewBox="0 0 500 280" aria-hidden="true"><circle cx="351" cy="105" r="77" fill="#ffdb79"/><path d="M0 216 Q145 154 306 186 T510 167V300H0" fill="#57bbaa"/><path d="M0 250 Q100 214 245 231T500 209V300H0" fill="#228e81"/><g stroke="#fff5db" fill="none" stroke-width="5"><path d="M56 194L510 149M156 191L156 91H176V190M371 165V54H391V160M36 171Q134 160 156 91M176 91Q284 221 371 54M391 54Q420 110 510 102"/><path d="M214 127V179M254 145V175M295 144V171M333 115V166M416 83V158M458 100V155" stroke-width="2"/><path d="M90 58q14 -14 29 1q14 -18 30 -9M213 41q10 -11 22 -2q10 -14 23 -8M114 234h47m151 -27h57m30 44h56" stroke-linecap="round"/></g></svg></template>
 <script>
 const $=id=>document.getElementById(id), main=document.querySelector('main'),money=n=>Math.round(n).toLocaleString('ko-KR')+'원',key='gg-week-v1';
 const plans=[['1회권',1,40000,0],['5회권',5,180000,10],['10회권',10,340000,15]];
-const places=[['바다책방','책과 차','계산대',1,1,'오후 2~4시',4,7],['햇살공방','공예','공방 입구',1,0,'오후 2~5시',55,12],['물결카페','카페','1층 카운터',1,1,'오후 1~3시',9,39],['모래극장','문화','안내 창구',0,1,'오후 2~3시',54,45],['산책정원','야외','입구 만남터',0,0,'오후 1~4시',19,66]];
+const places=[['바다책방','책과 차','계산대',1,1,'오후 2~4시'],['햇살공방','공예','공방 입구',1,0,'오후 2~5시'],['물결카페','카페','1층 카운터',1,1,'오후 1~3시'],['모래극장','문화','안내 창구',0,1,'오후 2~3시'],['산책정원','야외','입구 만남터',0,0,'오후 1~4시']];
 const original=['새해 책 한 권과 첫인사','겨울 바다 사진 산책','꽃 엽서 만들기','나만의 머그컵 꾸미기','영화표 직접 예매하기','친구와 시 읽기','제철 차와 디저트','겨울 꽃다발 수업','바닷길 걷기','우리 동네 단골 카페','추억 앨범 만들기','한 달 마무리 모임'].map((name,i)=>({name,day:[5,7,9,12,14,16,19,21,23,26,28,30][i],w:['화','목','토'][i%3],loc:[0,4,1,1,3,0,2,1,4,2,1,0][i],fee:[0,0,4000,12000,10000,0,7000,15000,0,6000,5000,0][i],other:[6,7,5,6,6,7,5,4,6,5,4,6][i]}));
 const weekdays=['월','화','수','목','금','토','일']
 const more=[
@@ -88,14 +208,15 @@ function family(){return '<h1>가족 소식</h1>'+box(s.share?'회원님이 공�
 
 
 
-function mapPage(){let ids=places.map((p,i)=>i).filter(i=>(!employee||places[i][3])&&(!largeMenu||places[i][4]));if(!ids.includes(loc))loc=ids[0];let p=places[loc];return '<h1>동네 지도</h1><p>광안리 가상 약도 · 실제 위치와 다릅니다.</p><div class="tools">'+btn('직원 주문','employee=!employee;render()',employee?'active':'')+btn('큰 글씨 메뉴','largeMenu=!largeMenu;render()',largeMenu?'active':'')+'</div><div class="grid two"><div class="map">'+ids.map(i=>'<button class="'+(i==loc?'active':'')+'" style="left:'+places[i][5]+'%;top:'+places[i][6]+'%" onclick="loc='+i+';render()">'+places[i][0]+'</button>').join('')+'<b>광안리 해변</b></div>'+box(tag(p[1])+'<h2>'+p[0]+'</h2><p>직원 주문　'+(loc==4?'해당 없음':p[3]?'가능':'기기 주문')+'<br>큰 글씨 메뉴　'+(loc==4?'해당 없음':p[4]?'있음':'없음')+'<br>도움 요청　'+p[2]+'<br>여유 시간　'+p[5]+'</p><small>확인일 예시 · '+(s.added.includes(loc)?'2027.01.05':'2026.12.20')+'</small>'+(r=='회원'?btn(s.fav.includes(loc)?'저장 취소':'다시 갈 곳에 저장','toggleFav()','cta'):''))+'</div>'+(r=='회원'?'<h2>이곳에서 열리는 활동</h2><div class="grid">'+events.map((e,i)=>e.loc==loc?card(i):'').join('')+'</div><h2>다시 갈 곳</h2>'+s.fav.map(i=>btn(places[i][0],'employee=largeMenu=false;loc='+i+';render()')).join(' '):'')}
+const pointByPlace={'바다책방':[20,14],'햇살공방':[78,18],'물결카페':[47,41],'모래극장':[79,54],'산책정원':[25,72]}
+function mapPage(){let ids=places.map((p,i)=>i).filter(i=>(!employee||places[i][3])&&(!largeMenu||places[i][4]));if(!ids.includes(loc))loc=ids[0];let p=places[loc];return '<h1>동네 지도</h1><p>광안리 가상 약도 · 실제 위치와 다릅니다.</p><div class="tools">'+btn('직원 주문','employee=!employee;render()',employee?'active':'')+btn('큰 글씨 메뉴','largeMenu=!largeMenu;render()',largeMenu?'active':'')+'</div><div class="grid two"><div class="map">'+ids.map(i=>'<button class="'+(i==loc?'active':'')+'" aria-pressed="'+(i===loc)+'" style="left:'+pointByPlace[places[i][0]][0]+'%;top:'+pointByPlace[places[i][0]][1]+'%" onclick="loc='+i+';render()">'+places[i][0]+'</button>').join('')+'<b>광안리 해변</b></div>'+box(tag(p[1])+'<h2>'+p[0]+'</h2><p>직원 주문　'+(loc==4?'해당 없음':p[3]?'가능':'기기 주문')+'<br>큰 글씨 메뉴　'+(loc==4?'해당 없음':p[4]?'있음':'없음')+'<br>도움 요청　'+p[2]+'<br>여유 시간　'+p[5]+'</p><small>확인일 예시 · '+(s.added.includes(loc)?'2027.01.05':'2026.12.20')+'</small>'+(r=='회원'?btn(s.fav.includes(loc)?'저장 취소':'다시 갈 곳에 저장','toggleFav()','cta'):''))+'</div>'+(r=='회원'?'<h2>이곳에서 열리는 활동</h2><div class="grid">'+events.map((e,i)=>e.loc==loc?card(i):'').join('')+'</div><h2>다시 갈 곳</h2>'+s.fav.map(i=>btn(places[i][0],'employee=largeMenu=false;loc='+i+';render()')).join(' '):'')}
 function toggleFav(){s.fav=s.fav.includes(loc)?s.fav.filter(i=>i!=loc):s.fav.concat(loc);save();render()}
 function manage(){return '<h1>출석 관리</h1><p>광안리점 · 체험 회원 1명의 신청 내역입니다. 다른 회원은 인원수만 표시합니다.</p>'+box(s.book.map(i=>'<div class="row line"><div>'+date(i)+' · '+events[i].name+(s.trial===i?' · 무료체험':'')+'<br>회원님　'+tag(s.att[i]?'출석 완료':'신청')+'　총 '+total(i)+'/8명</div>'+btn(s.att[i]?'출석 취소':'출석 확인','s.att['+i+']=!s.att['+i+'];save();render()',s.att[i]?'':'cta')+'</div>').join('')||'신청된 활동이 없습니다.')}
 function stores(){return '<h1>가게 관리</h1><p>점주에게 주문 방식과 여유 시간을 확인한 뒤 갱신하는 예시입니다.</p>'+box(places.map((p,i)=>'<div class="row line"><div>'+p[0]+' · '+p[5]+'<small>확인일 '+(s.added.includes(i)?'2027.01.05':'2026.12.20')+'</small></div>'+btn('재확인 기록','s.added.push('+i+');save();render()')+'</div>').join(''))}
 let nums=[560,34000,80,15000,10400000,20];
 
 
-function render(){if(!currentKey)return;$('size').setAttribute('aria-pressed',String(s.large));document.body.classList.toggle('big',s.large);$('size').textContent=s.large?'기본 글자':'글자 크게';document.querySelector('nav').innerHTML=tabs().map(t=>btn(t,"go('"+t+"')",t==tab?'active':'')).join('');main.innerHTML=({'홈':home,'활동 신청':activities,'동네 지도':mapPage,'내 일정':mine,'이용권':pricing,'가족 소식':family,'선물하기':pricing,'제안함':ideas,'출석 관리':manage,'가게 관리':stores,'손익 계산':finance})[tab]();if(tab=='손익 계산')profit()}
+function render(){if(!currentKey)return;$('size').setAttribute('aria-pressed',String(s.large));document.body.classList.toggle('big',s.large);$('size').textContent=s.large?'기본 글자':'글자 크게';document.querySelector('nav').innerHTML=tabs().map(t=>btn(t,"go('"+t+"')",t==tab?'active':'')).join('');main.innerHTML=({'홈':home,'활동 신청':activities,'동네 지도':mapPage,'내 일정':mine,'이용권':pricing,'가족 소식':family,'선물하기':pricing,'제안함':ideas,'출석 관리':manage,'가게 관리':stores,'손익 계산':finance})[tab]();if(tab=='손익 계산')profit();largeDesign()}
 function balance(){return '<div class="balance" role="status"><span>남은 이용권</span><strong>'+s.credits+'회</strong></div>'}
 
 function pickTrial(day){
@@ -175,7 +296,7 @@ async function api(path,data){
  return obj
 }
 function authUI(otp=false){
- document.body.classList.add('loggedOut')
+ document.body.classList.add('loggedOut');s.large=document.body.classList.contains("big")
  main.innerHTML='<div class="box login"><div class="logo"><i></i>같이가게</div><h1>'+(otp?'인증번호 입력':'휴대폰 번호로 로그인')+'</h1><p>'+(demo?'시연용 로그인입니다. 실제 번호 대신 가상 번호를 입력하세요. 문자는 발송되지 않습니다.':otp?'끝자리 '+memberPhone.slice(-4)+'로 보낸 문자 인증번호를 입력하세요.':'본인 확인과 무료체험 중복 신청 방지를 위해 문자로 인증합니다.')+'</p><form id="loginForm"><label>'+(otp?'문자 인증번호<input id="entry" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required>':'휴대폰 번호<input type="tel" id="entry" autocomplete="'+(demo?'off':'tel')+'" placeholder="010-0000-0001" maxlength="22" required>')+'</label><p role="alert" id="warn" class="bad"></p><button class="cta" id="sign">'+(demo?'시연 로그인':otp?'인증하고 로그인':'인증번호 받기')+'</button></form>'+(demo?btn('예시 번호로 시작',"sampleLogin()")+'<p>가상 번호 010-0000-0001 · 이 브라우저에서만 같은 번호의 중복 체험을 막습니다.</p>':otp?btn('번호 다시 입력','authUI()'):'')+'<hr><b>무료체험 1일권은 로그인 후 이용권 탭에서 선택하세요.</b></div>'
  $('loginForm').onsubmit=async e=>{
   e.preventDefault()
@@ -254,6 +375,68 @@ function passPanel(){
  return '<div class="box trialCard">'+tag('전화번호당 1회')+'<h2>무료체험 1일권</h2><h3>0원 · 하루 한 활동</h3><p>'+(active?date(s.trial)+' '+events[s.trial].name:s.claimed?'이미 신청한 번호입니다. 무료체험은 한 번만 신청할 수 있어요.':'추가 비용 없는 활동 중 하나를 고르세요. 유료 이용권은 그대로 남아요.')+'</p>'+(active?btn(s.att[s.trial]?'무료체험 완료':'신청 내역 보기','detail('+s.trial+')','cta'):s.claimed?tag('재신청 불가'):btn('무료체험 1일권 신청','trialOpen()','cta'))+'</div>'
 }
 window.addEventListener('storage',e=>{if(demo&&currentKey&&e.key===currentKey+':once'&&e.newValue){applyTrial(JSON.parse(e.newValue));$('dlg').close();render()}})
+const icons={
+ home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
+ calendar:'M4 5H20V21H4Z M4 10H20M8 3V7M16 3V7 M8 15H10M14 15H16',
+ pin:'M12 22S4 14 4 9A8 8 0 1 1 20 9Q20 14 12 22ZM15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9',
+ ticket:'M3 5H21V9A3 3 0 0 0 21 15V19H3V15A3 3 0 0 0 3 9ZM15 6V8M15 11V13M15 16V18',
+ check:'M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 12L11 15 16 9',
+ person:'M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19A8 6 0 0 1 20 19V21Z',
+ next:'M4 12H20M14 6L20 12 14 18',
+ idea:'M5 18L4 22 10 19H18Q21 19 21 16V6Q21 3 18 3H6Q3 3 3 6V15Q3 17 5 18M8 11H16M12 7V15',
+ list:'M8 6H21M8 12H21M8 18H21M3 6H4M3 12H4M3 18H4'
+}
+function ic(k){return '<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>'}
+function accountPanel(){
+ pop('내 계정','<p>'+safe($('userLabel').textContent)+'</p><label>화면 선택<select style="width:100%" onchange="closePop();switchRole(this.value)">'+['회원','가족','매니저'].map(x=>'<option '+(r===x?'selected':'')+'>'+x+'</option>').join('')+'</select></label>','logout()','로그아웃')
+}
+function largeDesign(){
+ if(!s.large)return
+ const items={'홈':['home','홈'],'활동 신청':['calendar','활동'],'동네 지도':['pin','지도'],'내 일정':['check','일정'],'이용권':['ticket','이용권'],'가족 소식':['home','소식'],'선물하기':['ticket','선물'],'출석 관리':['check','출석'],'제안함':['idea','제안'],'가게 관리':['pin','가게'],'손익 계산':['list','손익']}
+ document.querySelectorAll('nav button').forEach((b,i)=>{
+  let v=tabs()[i],item=items[v];b.setAttribute('aria-label',v);if(tab===v)b.setAttribute('aria-current','page')
+  b.innerHTML=ic(item[0])+'<span class="long">'+v+'</span><span class="short">'+item[1]+'</span>'
+ })
+ const el=q=>main.querySelector(q)
+ if(tab==='홈'){
+  el('.hero').innerHTML='<div class="intro">'+$('art').innerHTML+'<small>광안리 · 2027년 1월</small><h1>오늘은 어디로<br>같이 갈까요?</h1></div><div class="wallet">'+balance()+btn('활동 고르기 '+ic('next'),"go('활동 신청')",'pick')+'</div>'
+  let sh=el('.tools')
+  sh.className='shortcuts'
+  sh.innerHTML=btn(ic('ticket')+'이용권 보기',"go('이용권')")+btn(ic('idea')+'활동 제안','propose()')+(s.ideas.length?btn('내 제안 '+s.ideas.length+'건','myIdeas()'):'')
+  if(!s.book.some(i=>!s.att[i])){let h=el(':scope > h2');h.nextElementSibling.remove();h.remove()}
+  let more=el(':scope > .proposal')
+  if(more){more.textContent='추가 비용 없는 활동 보기';more.style.marginBottom='16px'}
+ }
+ if(tab==='활동 신청'){
+  const f=el(':scope > .box');f.className='filterBox'
+  f.querySelector('h3').remove();f.querySelector('p').remove()
+  f.querySelector('label').firstChild.textContent='추가 비용 없는 활동 수'
+  el('.tools').classList.add('days')
+  el('.days').querySelectorAll('button').forEach(b=>{b.setAttribute('aria-label',b.textContent);b.textContent=b.textContent.replace('요일','')})
+  el('h1').after(el('.balance'))
+ }
+ if(tab==='동네 지도'){
+  el('p').textContent='광안리 가상 약도'
+  el('.tools').classList.add('mapFilters')
+ }
+ if(tab==='내 일정'){
+  let header=el('h1'),balanceBox=el('.balance'),stats=el('p')
+  main.prepend(header,balanceBox,stats)
+  stats.className='summary'
+  stats.innerHTML='신청 '+s.book.length+'회　·　출석 '+s.book.filter(i=>s.att[i]).length+'회<strong>추가 비용 '+money(s.book.reduce((a,i)=>a+events[i].fee,0))+'</strong>'
+  if(!s.book.length)el('.grid').innerHTML=box('<p>아직 신청한 활동이 없어요.</p>'+btn('1월 활동 둘러보기',"go('활동 신청')",'cta'))
+  el('.grid').after(el('.tools'))
+ }
+ if(tab==='이용권'||tab==='선물하기'){
+  el('.grid').classList.add('plans')
+  el(':scope > p').textContent='자동결제 없이 원하는 만큼 충전하세요. 추가 비용은 신청 전에 확인할 수 있어요.'
+  if(el('.trialCard')){let c=el('.trialCard');c.querySelector('h3').textContent='0원';if(!s.claimed)c.querySelector('p').textContent='원하는 활동 한 번을 이용권 차감 없이 체험해 보세요.'}
+ }
+ main.querySelectorAll('.balance span').forEach(x=>x.insertAdjacentHTML('afterbegin',ic('ticket')))
+ main.querySelectorAll('.grid .box').forEach(x=>{if(x.querySelector('[onclick^="detail("]'))x.classList.add('event')})
+}
+$('accountOpen').innerHTML=ic('person')
+
 authUI()
 
 </script></html>
