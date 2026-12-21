@@ -3,17 +3,57 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#163e37;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;line-height:1.55;letter-spacing:-.025em}button,select,input{font:inherit;color:inherit;border:1px solid #ccdbd5;background:white;padding:10px 16px;border-radius:14px;min-height:48px;cursor:pointer;font-weight:700}button:hover{border-color:#017b65}button:focus-visible{outline:4px solid #df7c25}button:disabled{cursor:default;opacity:.6}button.active,.cta{background:#10584d;color:white;border-color:#10584d}.sun{background:#ffdb79;border:0;color:#213c32}.bar,main,nav,.foot{width:min(1060px,94%);margin:auto}.row,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.bar{padding:18px 0}.logo{font-size:1.7em;letter-spacing:-.09em;font-weight:1000}.logo i{display:inline-block;background:#f7b23d;width:21px;height:21px;border-radius:100% 100% 0;margin-right:7px;transform:rotate(45deg)}small,.muted{font-size:.88em;color:#506960;display:block}nav{border-bottom:1px solid #cedbd4;padding-bottom:10px;justify-content:flex-start;gap:5px}nav button{background:none;border:none}main{padding:22px 0}h1,h2,h3,p{margin:0 0 10px}h1{font-size:2.1em;line-height:1.26;letter-spacing:-.055em}h2{font-size:1.38em;margin:22px 0 12px}h3{font-size:1.22em;line-height:1.36}p{line-height:1.65}.hero{background:#104b43;color:white;border-radius:26px;position:relative;overflow:hidden;padding:38px}.hero div{position:relative;max-width:64%}.hero svg{position:absolute;bottom:0;right:0;width:47%;height:auto}.hero small{color:#ffdb79;font-weight:bold;margin-bottom:13px}.hero p{color:#deefe6}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.box{background:#fff;border-radius:20px;border:1px solid #dbe5df;padding:22px;overflow-wrap:anywhere}.box h3{margin-top:8px}.box button{margin-top:9px}.tag{font-size:.88em;background:#e4f3e9;color:#145742;padding:5px 10px;border-radius:10px;display:inline-block;font-weight:bold}.price{font-size:1.6em;font-weight:bold}.foot{text-align:center;padding:18px 0 35px;font-size:.86em;color:#526b61}.foot button{font-size:1em;min-height:40px;margin:5px}.tools{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.selected{border:2px solid #00816c;background:#f3fffa}.map{position:relative;min-height:370px;border-radius:18px;background:linear-gradient(90deg,transparent 32%,white 32% 35%,transparent 35% 70%,white 70% 73%,transparent 73%),linear-gradient(#dbead2 28%,white 28% 33%,#e4ecd9 33% 59%,white 59% 64%,#fbe8b8 64% 80%,#9bd8dc 80%);overflow:hidden}.map button{position:absolute;font-size:.9em;padding:6px 9px;box-shadow:0 4px 10px #2342}.map b{position:absolute;bottom:5%;left:40%}dialog{max-width:min(94vw,510px);border:none;border-radius:20px;color:inherit;padding:26px}dialog::backdrop{background:#132b28a8}#msg{pointer-events:none;position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#173e37;color:white;padding:16px;z-index:5;border-radius:12px;width:max-content;max-width:95vw}label{display:block;margin-bottom:13px}input{width:100%;cursor:text;margin-top:4px}output{font-weight:bold;font-size:1.25em}hr{border:0;border-top:1px solid #d7dfd9;margin:18px 0}.bad{color:#a52b13}.big{font-size:20px}.line{padding:12px 0;border-bottom:1px solid #dce7e2}.line button{margin:0}.plain{background:none;border:0;padding:4px}
 @media(max-width:760px){.bar{padding:10px 0}.grid{grid-template-columns:1fr}h1{font-size:1.65em}.hero{padding:22px 20px 120px}.hero div{max-width:100%}.hero svg{width:235px}.box{padding:17px}.logo{font-size:1.38em}button,select{padding:8px 10px}nav{gap:2px;justify-content:space-around}nav button{padding:8px 5px;font-size:.94em}.bar small{display:none}.bar select{max-width:44vw}.map button{font-size:.8em}.big .map button{font-size:14px}main{padding:14px 0}}
+ 
+.balance{display:flex;gap:14px;align-items:center;justify-content:space-between;max-width:360px;font-weight:800;border-radius:18px;background:#ffdf88;color:#153b32;padding:10px 19px;margin:12px 0 18px;box-shadow:0 4px 0 #c28e32;font-size:1.18em}
+.balance strong{font-size:1.75em;line-height:1.2}
+.hero .balance{max-width:355px}.hero .tools{max-width:100%}.hero .tools button{margin:0;color:#123e35}
+.proposal{border:2px solid #116557;background:#fff;color:#11594e}
+.trial{background:#ffdf88;color:#193831;border:1px solid #d19b37}
+textarea{font:inherit;color:inherit;width:100%;border:2px solid #8eafa3;border-radius:12px;padding:10px}
+dialog{max-height:90dvh;overflow:auto}dialog h2{margin-top:4px}
+#msg{border:2px solid white}button,select{touch-action:manipulation}
+.big{font-size:clamp(23px,3vw,28px);line-height:1.48;color:#092d25}
+.big :is(small,.tag,.foot,.foot button,nav button,.map button,.muted,button,select,textarea,input){font-size:inherit}
+.big small,.big .foot{color:#234b42}.big .hero small{color:#ffe5a1}
+.big h1{font-size:1.45em}.big h2,.big h3{font-size:1.22em}
+.big button,.big select{min-height:62px;border-width:2px}
+.big .grid,.big .grid.two{grid-template-columns:1fr}.big .hero svg{display:none}
+.big .hero{padding:22px}.big .hero div{max-width:100%}.big .hero .balance,.big .balance{max-width:480px;font-size:1em}
+.big .map{display:flex;flex-direction:column;gap:12px;padding:16px;min-height:0}
+.big .map button,.big .map b{position:static;text-align:center}
+.big .tools button{flex-grow:1}.big .box{padding:16px}
+.big .price{font-size:1.28em}.big .bar small{display:none}
+.big dialog{padding:18px;max-width:min(96vw,685px)}
+.big .bar select{max-width:none}.big .bar>div:last-child{display:flex;gap:5px;flex-wrap:wrap}
+.big nav{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.big nav button:not(.active){background:white;border:2px solid #87aaa0}
+.big nav button:last-child:nth-child(odd){grid-column:1/-1}
+@media(min-width:880px){.big nav{display:flex}.big nav button{flex:1}}
+@media(max-width:500px){.big .bar{justify-content:center}.big .bar button,.big .bar select{padding:6px}.big .hero{padding:15px}.big .balance{padding:10px;flex-wrap:wrap}.big .balance strong{font-size:1.4em}.big .box button{width:100%}.big .logo{font-size:1.18em}.big .bar>div:last-child{justify-content:center}.big nav button{min-height:54px}.big .tools button{width:100%}}
 </style>
 <header class="bar"><div class="logo"><i></i>같이가게</div><small>광안리점　·　2027년 1월 체험판</small><div><button id="size" onclick="size()">글자 크게</button> <select aria-label="역할 선택" onchange="switchRole(this.value)" id="role"><option>회원</option><option>가족</option><option>매니저</option></select></div></header>
 <nav></nav><main></main><div class="foot">광안리점 · 2027년 1월 가상 데이터<br>시연 전용이며 실제 결제와 전송은 없습니다. 이 브라우저에만 저장됩니다.<br><button onclick="reset()">처음부터 체험</button></div>
 <dialog id="dlg"></dialog><div role="status" hidden id="msg"></div>
 <template id="art"><svg viewBox="0 0 500 280" aria-hidden="true"><circle cx="351" cy="105" r="77" fill="#ffdb79"/><path d="M0 216 Q145 154 306 186 T510 167V300H0" fill="#57bbaa"/><path d="M0 250 Q100 214 245 231T500 209V300H0" fill="#228e81"/><g stroke="#fff5db" fill="none" stroke-width="5"><path d="M56 194L510 149M156 191L156 91H176V190M371 165V54H391V160M36 171Q134 160 156 91M176 91Q284 221 371 54M391 54Q420 110 510 102"/><path d="M214 127V179M254 145V175M295 144V171M333 115V166M416 83V158M458 100V155" stroke-width="2"/><path d="M90 58q14 -14 29 1q14 -18 30 -9M213 41q10 -11 22 -2q10 -14 23 -8M114 234h47m151 -27h57m30 44h56" stroke-linecap="round"/></g></svg></template>
 <script>
-const $=id=>document.getElementById(id), main=document.querySelector('main'),money=n=>Math.round(n).toLocaleString('ko-KR')+'원',key='gg-demo-v3';
-const plans=[['산책반',4,149000],['나들이반',8,269000],['단짝반',12,369000]];
+const $=id=>document.getElementById(id), main=document.querySelector('main'),money=n=>Math.round(n).toLocaleString('ko-KR')+'원',key='gg-week-v1';
+const plans=[['1회권',1,40000,0],['5회권',5,180000,10],['10회권',10,340000,15]];
 const places=[['바다책방','책과 차','계산대',1,1,'오후 2~4시',4,7],['햇살공방','공예','공방 입구',1,0,'오후 2~5시',55,12],['물결카페','카페','1층 카운터',1,1,'오후 1~3시',9,39],['모래극장','문화','안내 창구',0,1,'오후 2~3시',54,45],['산책정원','야외','입구 만남터',0,0,'오후 1~4시',19,66]];
-const events=['새해 책 한 권과 차 한 잔','겨울 바다 사진 산책','꽃 엽서 만들기','나만의 머그컵 꾸미기','영화표 직접 예매하기','친구와 시 읽기','제철 차와 디저트','겨울 꽃다발 수업','바닷길 걷기','우리 동네 단골 카페','추억 앨범 만들기','한 달 마무리 모임'].map((name,i)=>({name,day:[5,7,9,12,14,16,19,21,23,26,28,30][i],w:['화','목','토'][i%3],loc:[0,4,1,1,3,0,2,1,4,2,1,0][i],fee:[5000,0,4000,12000,10000,0,7000,15000,0,6000,5000,0][i],other:[6,7,5,6,6,7,5,4,6,5,4,6][i]}));
-const initial=()=>({plan:1,book:[0],att:{},share:false,gift:-1,fav:[],large:false,vote:-1,added:[]});let s=initial(),r='회원',tab='홈',filter='전체',employee=false,largeMenu=false,loc=0,timer;
+const original=['새해 책 한 권과 첫인사','겨울 바다 사진 산책','꽃 엽서 만들기','나만의 머그컵 꾸미기','영화표 직접 예매하기','친구와 시 읽기','제철 차와 디저트','겨울 꽃다발 수업','바닷길 걷기','우리 동네 단골 카페','추억 앨범 만들기','한 달 마무리 모임'].map((name,i)=>({name,day:[5,7,9,12,14,16,19,21,23,26,28,30][i],w:['화','목','토'][i%3],loc:[0,4,1,1,3,0,2,1,4,2,1,0][i],fee:[0,0,4000,12000,10000,0,7000,15000,0,6000,5000,0][i],other:[6,7,5,6,6,7,5,4,6,5,4,6][i]}));
+const weekdays=['월','화','수','목','금','토','일']
+const more=[
+ [1,'새해 소원 나누기',4,0],[2,'해변에서 겨울새 찾기',4,0],[3,'일요일 시 낭독회',0,0],[4,'광안리 첫걸음 산책',4,0],[6,'그림책 함께 읽기',0,0],[8,'좋아하는 노래 이야기',0,0],[10,'바다 유리 공예',1,8000],[11,'향기로운 차 모임',2,5000],[13,'사진으로 남기는 광안리',4,0],[15,'추억의 영화 감상',3,9000],[17,'해변 스트레칭',4,0],[18,'손편지 쓰는 오후',0,0],[20,'작은 꽃병 꾸미기',1,6000],[22,'바닷가 걷기 모임',4,0],[24,'일요일 차와 독서',2,6000],[25,'친구와 엽서 그리기',1,4000],[27,'내 인생의 한 문장',0,0],[29,'해변 풍경 사진전',4,0],[31,'다음 달 산책길 정하기',4,0]]
+const events=original.concat(more.map(([day,name,loc,fee])=>({day,name,loc,fee,other:day%4+3}))).sort((a,b)=>a.day-b.day)
+events.forEach(e=>e.w=weekdays[(e.day+3)%7])
+const included={9:['겨울 바다 구도 잡기 사진 교실',4],11:['내 인생의 책 소개하기',0],20:['광안리 골목 풍경 탐방',4]}
+for(const e of events)if(included[e.day]){[e.name,e.loc]=included[e.day];e.fee=0}
+let onlyIncluded=false,weekNo=-1
+const weeks=[[1,3],[4,10],[11,17],[18,24],[25,31]]
+const inWeek=(e,k)=>k<0||(e.day>=weeks[k][0]&&e.day<=weeks[k][1])
+const countIncluded=k=>events.filter(e=>!e.fee&&inWeek(e,k)).length
+function showIncluded(){go('활동 신청');onlyIncluded=true;render()}
+
+const initial=()=>({credits:5,trial:-1,ideas:[],book:[],att:{},share:false,gift:-1,fav:[],large:false,vote:-1,added:[]});let s=initial(),r='회원',tab='홈',filter='전체',employee=false,largeMenu=false,loc=0,timer;
 try{s=JSON.parse(localStorage.getItem(key))||s}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{toast('이 창을 닫으면 기록이 사라질 수 있어요.')}}
 function toast(t){clearTimeout(timer);$('msg').hidden=false;$('msg').textContent=t;timer=setTimeout(()=>$('msg').hidden=true,2600)}
@@ -21,33 +61,93 @@ function btn(t,f,c=''){return '<button class="'+c+'" onclick="'+f+'">'+t+'</butt
 function pop(t,body,f,label='확인'){$('dlg').innerHTML='<h2>'+t+'</h2>'+body+'<div class="tools">'+btn('닫기','closePop()')+(f?btn(label,'closePop();'+f,'cta'):'')+'</div>';$('dlg').showModal()}
 function closePop(){$('dlg').close()}
 function reset(){pop('체험 기록을 지울까요?','신청과 출석, 선물, 계산기 입력이 모두 초기화됩니다.','start()','초기화')}
-function start(){s=initial();nums=[80,269000,80,15000,10400000];employee=largeMenu=false;loc=0;save();switchRole('회원')}
+function start(){s=initial();nums=[560,34000,80,15000,10400000,20];employee=largeMenu=false;loc=0;save();switchRole('회원')}
 function size(){s.large=!s.large;save();render()}
 function switchRole(v){r=v;$('role').value=r;go(tabs()[0])}
-function tabs(){return r=='회원'?['홈','활동 신청','동네 지도','내 일정','이용권']:r=='가족'?['가족 소식','선물하기','동네 지도']:['출석 관리','가게 관리','손익 계산']}
-function go(v){tab=v;filter='전체';render();window.scrollTo(0,0)}
+function tabs(){return r=='회원'?['홈','활동 신청','동네 지도','내 일정','이용권']:r=='가족'?['가족 소식','선물하기','동네 지도']:['출석 관리','제안함','가게 관리','손익 계산']}
+function go(v){tab=v;filter='전체';weekNo=-1;onlyIncluded=false;render();window.scrollTo(0,0)}
 function box(t,c=''){return '<div class="box '+c+'">'+t+'</div>'}
 function tag(t){return '<span class="tag">'+t+'</span>'}
 function date(i){return '1월 '+events[i].day+'일 ('+events[i].w+')'}
 function total(i){return events[i].other+Number(s.book.includes(i))}
-function card(i){let e=events[i],yes=s.book.includes(i);return box(tag(date(i))+'<h3>'+e.name+'</h3><p>'+places[e.loc][0]+' · 오후 2~4시</p><small>'+(e.fee?'별도 비용 '+money(e.fee):'별도 비용 없음')+'　·　'+total(i)+'/8명</small>'+btn(s.att[i]?'참여 완료':yes?'신청 내역':'자세히 보기','detail('+i+')',yes?'':'cta'),yes?'selected':'')}
-function detail(i){let e=events[i],yes=s.book.includes(i),full=s.book.length>=plans[s.plan][1],att=s.att[i];pop(e.name,'<p>'+date(i)+' 오후 2~4시<br>'+places[e.loc][0]+' 입구에서 만나요.<br>매니저 2명 동행 · 정원 8명</p><p>이용권 1회 사용 · 별도 비용 '+money(e.fee)+'</p><small>식음료·입장료·재료비는 현장 부담입니다. 체험판은 출석 전까지 취소하면 횟수가 복원됩니다.</small><p>'+(att?'출석이 기록된 활동입니다.':!yes&&full?'남은 이용권이 없습니다.':'')+'</p>',att||(!yes&&(full||total(i)>=8))?'':'book('+i+')',yes?'신청 취소':'신청하기')}
-function book(i){if(s.att[i])return;if(s.book.includes(i))s.book=s.book.filter(x=>x!=i);else if(s.book.length<plans[s.plan][1]&&total(i)<8)s.book.push(i);s.book.sort((a,b)=>a-b);save();render();toast(s.book.includes(i)?'신청했어요. 내 일정에서 확인하세요.':'취소했어요. 1회가 복원됐어요.')}
-function home(){let next=s.book.find(i=>!s.att[i]);return '<div class="hero">'+$('art').innerHTML+'<div><small>광안리　/　1월 '+plans[s.plan][0]+'</small><h1>영희님, 이번 주에는<br>어디로 같이 갈까요?</h1><p>남은 신청 횟수 '+(plans[s.plan][1]-s.book.length)+'회　·　총 '+plans[s.plan][1]+'회</p>'+btn('활동 고르기 →',"go(\'활동 신청\')",'sun')+'</div></div>'+gift()+'<h2>다가오는 약속</h2>'+box(next===undefined?'예정된 활동이 없어요.':'<div class="row"><div>'+tag(date(next)+' 오후 2시')+'<h3>'+events[next].name+'</h3>'+places[events[next].loc][0]+' 입구</div>'+btn('상세 보기','detail('+next+')')+'</div>')+'<h2>이번 달 추천 활동</h2><div class="grid">'+[1,3,6].map(card).join('')+'</div>'}
-function activities(){return '<h1>1월 활동 신청</h1><p>광안리점 · 화·목·토요일 오후 2시 · 남은 횟수 '+(plans[s.plan][1]-s.book.length)+'회</p><div class="tools">'+['전체','화','목','토'].map(x=>btn(x=='전체'?x:x+'요일',"filter='"+x+"';render()",filter==x?'active':'')).join('')+'</div><div class="grid">'+events.map((e,i)=>filter=='전체'||filter==e.w?card(i):'').join('')+'</div>'}
-function mine(){return '<h1>내 일정</h1><p>신청 '+s.book.length+'회 · 출석 '+s.book.filter(i=>s.att[i]).length+'회 · 별도 비용 합계 '+money(s.book.reduce((a,i)=>a+events[i].fee,0))+'</p><div class="grid">'+s.book.map(card).join('')+'</div><h2>가족에게 소식 공유</h2>'+box('신청 일정과 출석 상태를 가족 화면에 표시합니다. 언제든 끌 수 있어요.<br>'+btn(s.share?'공유 끄기':'공유에 동의하기','s.share=!s.share;save();render()','cta'))+'<h2>다음 달 희망 활동 투표</h2>'+['차 시음','도자기','바다 산책'].map((x,i)=>btn(x,'s.vote='+i+';save();render()',s.vote==i?'active':'')).join(' ')}
+function card(i){let e=events[i],yes=s.book.includes(i);return box(tag(date(i))+(s.trial===i?' '+tag('무료체험'):'')+'<h3>'+e.name+'</h3><p>'+places[e.loc][0]+' · 오후 2~4시</p><small>'+(e.fee?'별도 비용 '+money(e.fee):'<b>추가 비용 없음</b>')+'　·　'+total(i)+'/8명</small>'+btn(s.att[i]?'참여 완료':yes?'신청 내역':'자세히 보기','detail('+i+')',yes?'':'cta'),yes?'selected':'')}
+
+
+
+function activities(){
+ const show=events.map((e,i)=>inWeek(e,weekNo)&&(filter==='전체'||filter===e.w)&&(!onlyIncluded||!e.fee)?card(i):'').join('')
+ return balance()+trialBtn()+'<h1>1월 활동 신청</h1><p>광안리점 · 월~일 매일 오후 2~4시</p>'+
+ box('<h3>매주 3회 이상, 추가 비용 없이</h3><p>이용권 1회만 사용해요. 무료체험 1일권은 처음 한 번, 이용권도 쓰지 않아요.</p><label>주별 추가 비용 없는 활동 수<select style="width:100%" onchange="weekNo=Number(this.value);render()"><option value="-1">1월 전체 · '+countIncluded(-1)+'회</option>'+weeks.map(([a,b],i)=>'<option value="'+i+'" '+(weekNo===i?'selected':'')+'>'+a+'~'+b+'일 · '+countIncluded(i)+'회</option>').join('')+'</select></label><button class="'+(onlyIncluded?'active':'proposal')+'" aria-pressed="'+onlyIncluded+'" onclick="onlyIncluded=!onlyIncluded;render()">'+(onlyIncluded?'✓ ':'')+'추가 비용 없음</button>')+
+ '<div class="tools">'+['전체',...weekdays].map(x=>btn(x==='전체'?x:x+'요일',"filter='"+x+"';render()",filter===x?'active':'')).join('')+'</div><div class="grid">'+(show||box('선택한 조건에 맞는 일정이 없어요.<br>'+btn('전체 일정 보기',"go('활동 신청')")))+'</div>'
+}
+function mine(){return suggestion()+balance()+'<h1>내 일정</h1><p>신청 '+s.book.length+'회 · 출석 '+s.book.filter(i=>s.att[i]).length+'회 · 별도 비용 합계 '+money(s.book.reduce((a,i)=>a+events[i].fee,0))+'</p><div class="grid">'+s.book.map(card).join('')+'</div><h2>가족에게 소식 공유</h2>'+box('신청 일정과 출석 상태를 가족 화면에 표시합니다. 언제든 끌 수 있어요.<br>'+btn(s.share?'공유 끄기':'공유에 동의하기','s.share=!s.share;save();render()','cta'))+'<h2>다음 달 희망 활동 투표</h2>'+['차 시음','도자기','바다 산책'].map((x,i)=>btn(x,'s.vote='+i+';save();render()',s.vote==i?'active':'')).join(' ')}
 function family(){return '<h1>가족 소식</h1>'+box(s.share?'영희님이 공유한 1월 활동'+s.book.map(i=>'<div class="line">'+date(i)+' '+events[i].name+'　'+tag(s.att[i]?'출석':'신청')+'</div>').join(''):'회원이 공유에 동의한 뒤에 일정과 출석을 볼 수 있습니다. 회원 화면의 ‘내 일정’에서 설정할 수 있어요.')+'<h2>이용권 선물</h2>'+box((s.gift<0?'전달 대기 중인 선물이 없습니다.':plans[s.gift][0]+' 수락 대기 중')+'<br>'+btn('선물 고르기',"go('선물하기')",'cta'))}
-function gift(){return s.gift<0?'':'<h2>가족이 보낸 선물</h2>'+box(plans[s.gift][0]+' · 현재 1월 이용권을 교체합니다.<br>'+btn('수락하기','choose('+s.gift+',true)','cta')+btn('거절하기','s.gift=-1;save();render()'))}
-function choose(i,accept=false){let p=plans[i];if(r=='회원'&&p[1]<s.book.length)return pop('변경할 수 없어요','현재 신청 횟수가 새 이용권보다 많아요.');pop(r=='가족'?'영희님께 선물할까요?':'1월 이용권을 바꿀까요?',p[0]+' · '+p[1]+'회 · '+money(p[2])+'<p>체험 전용입니다. 실제 금액은 청구되지 않습니다.'+(r=='가족'?' 회원이 수락하면 기존 이용권을 교체합니다.':' 신청 기록은 유지됩니다.')+'</p>',r=='가족'?'s.gift='+i+';save();go(\'가족 소식\')':'s.plan='+i+';'+(accept?'s.gift=-1;':'')+'save();go(\'홈\')','체험 확정')}
-function pricing(){return '<h1>'+tab+'</h1><p>1월 한 달 · 회당 2시간 · 식음료, 재료비와 입장료 별도</p><div class="grid">'+plans.map((p,i)=>box(tag('월 '+p[1]+'회')+'<h2>'+p[0]+'</h2><div class="price">'+money(p[2])+'</div>회당 '+money(p[2]/p[1])+'<br>'+btn(r=='가족'?'선물하기':i==s.plan?'사용 중':'이용권 변경','choose('+i+')','cta'))).join('')+'</div>'+giftIfMember()}
-function giftIfMember(){return r=='회원'?gift():''}
+
+
+
+
 function mapPage(){let ids=places.map((p,i)=>i).filter(i=>(!employee||places[i][3])&&(!largeMenu||places[i][4]));if(!ids.includes(loc))loc=ids[0];let p=places[loc];return '<h1>동네 지도</h1><p>광안리 가상 약도 · 실제 위치와 다릅니다.</p><div class="tools">'+btn('직원 주문','employee=!employee;render()',employee?'active':'')+btn('큰 글씨 메뉴','largeMenu=!largeMenu;render()',largeMenu?'active':'')+'</div><div class="grid two"><div class="map">'+ids.map(i=>'<button class="'+(i==loc?'active':'')+'" style="left:'+places[i][5]+'%;top:'+places[i][6]+'%" onclick="loc='+i+';render()">'+places[i][0]+'</button>').join('')+'<b>광안리 해변</b></div>'+box(tag(p[1])+'<h2>'+p[0]+'</h2><p>직원 주문　'+(loc==4?'해당 없음':p[3]?'가능':'기기 주문')+'<br>큰 글씨 메뉴　'+(loc==4?'해당 없음':p[4]?'있음':'없음')+'<br>도움 요청　'+p[2]+'<br>여유 시간　'+p[5]+'</p><small>확인일 예시 · '+(s.added.includes(loc)?'2027.01.05':'2026.12.20')+'</small>'+(r=='회원'?btn(s.fav.includes(loc)?'저장 취소':'다시 갈 곳에 저장','toggleFav()','cta'):''))+'</div>'+(r=='회원'?'<h2>이곳에서 열리는 활동</h2><div class="grid">'+events.map((e,i)=>e.loc==loc?card(i):'').join('')+'</div><h2>다시 갈 곳</h2>'+s.fav.map(i=>btn(places[i][0],'employee=largeMenu=false;loc='+i+';render()')).join(' '):'')}
 function toggleFav(){s.fav=s.fav.includes(loc)?s.fav.filter(i=>i!=loc):s.fav.concat(loc);save();render()}
-function manage(){return '<h1>출석 관리</h1><p>광안리점 · 체험 회원 1명의 신청 내역입니다. 다른 회원은 인원수만 표시합니다.</p>'+box(s.book.map(i=>'<div class="row line"><div>'+date(i)+' · '+events[i].name+'<br>영희님　'+tag(s.att[i]?'출석 완료':'신청')+'　총 '+total(i)+'/8명</div>'+btn(s.att[i]?'출석 취소':'출석 확인','s.att['+i+']=!s.att['+i+'];save();render()',s.att[i]?'':'cta')+'</div>').join('')||'신청된 활동이 없습니다.')}
+function manage(){return '<h1>출석 관리</h1><p>광안리점 · 체험 회원 1명의 신청 내역입니다. 다른 회원은 인원수만 표시합니다.</p>'+box(s.book.map(i=>'<div class="row line"><div>'+date(i)+' · '+events[i].name+(s.trial===i?' · 무료체험':'')+'<br>영희님　'+tag(s.att[i]?'출석 완료':'신청')+'　총 '+total(i)+'/8명</div>'+btn(s.att[i]?'출석 취소':'출석 확인','s.att['+i+']=!s.att['+i+'];save();render()',s.att[i]?'':'cta')+'</div>').join('')||'신청된 활동이 없습니다.')}
 function stores(){return '<h1>가게 관리</h1><p>점주에게 주문 방식과 여유 시간을 확인한 뒤 갱신하는 예시입니다.</p>'+box(places.map((p,i)=>'<div class="row line"><div>'+p[0]+' · '+p[5]+'<small>확인일 '+(s.added.includes(i)?'2027.01.05':'2026.12.20')+'</small></div>'+btn('재확인 기록','s.added.push('+i+');save();render()')+'</div>').join(''))}
-let nums=[80,269000,80,15000,10400000];
-function finance(){return '<h1>월 손익 계산</h1><p>나들이반 월 8회 기준 · 현장 매니저 2명 × 3시간 · 결제 수수료 3% 가정</p><div class="grid two">'+box(['유료 회원 수','월 이용료 (원)','월 운영 횟수','시간당 인건비 (원)','기타 월 비용 (원)'].map((x,i)=>'<label>'+x+'<input type="number" min="0" value="'+nums[i]+'" oninput="nums['+i+']=Number(this.value);profit()"></label>').join(''))+box('<div id="report"></div><div class="tools">'+[64,68,72,80].map(n=>btn(n+'명','nums[0]='+n+';render()')).join('')+'</div><small>기타 월 비용에는 대표·관리자 급여, 인건비 부대비용, 보험, 사무실, 앱, 홍보, 교통 등이 포함됩니다. 세금과 초기 개발비는 제외한 추정치입니다.</small>')+'</div>'}
-function profit(){let [n,p,h,w,f]=nums,a=n*p,c=h*w*6+a*.03+f,z=a-c,k=Math.ceil((h*w*6+f)/(.97*p));$('report').innerHTML=nums.some(v=>!Number.isSafeInteger(v)||v<0)||!p||!h?'금액과 인원은 정수로 입력하세요. 운영 횟수와 이용료는 0보다 커야 합니다.':'<h3>월 예상 잔액</h3><output class="'+(z<0?'bad':'')+'">'+money(z)+'</output><hr>매출 '+money(a)+'<br>지출 '+money(c)+'<br>손익분기 '+k+'명<br>좌석 사용률 '+(100*n/h).toFixed(1)+'%<p class="bad">'+(n>h?'정원 초과로 운영 불가. 회차를 늘리세요.':k>h?'만석이어도 손실이 발생합니다.':'')+'</p>'}
-function render(){document.body.classList.toggle('big',s.large);$('size').textContent=s.large?'기본 글자':'글자 크게';document.querySelector('nav').innerHTML=tabs().map(t=>btn(t,"go('"+t+"')",t==tab?'active':'')).join('');main.innerHTML=({'홈':home,'활동 신청':activities,'동네 지도':mapPage,'내 일정':mine,'이용권':pricing,'가족 소식':family,'선물하기':pricing,'출석 관리':manage,'가게 관리':stores,'손익 계산':finance})[tab]();if(tab=='손익 계산')profit()}
+let nums=[560,34000,80,15000,10400000,20];
+
+
+function render(){$('size').setAttribute('aria-pressed',String(s.large));document.body.classList.toggle('big',s.large);$('size').textContent=s.large?'기본 글자':'글자 크게';document.querySelector('nav').innerHTML=tabs().map(t=>btn(t,"go('"+t+"')",t==tab?'active':'')).join('');main.innerHTML=({'홈':home,'활동 신청':activities,'동네 지도':mapPage,'내 일정':mine,'이용권':pricing,'가족 소식':family,'선물하기':pricing,'제안함':ideas,'출석 관리':manage,'가게 관리':stores,'손익 계산':finance})[tab]();if(tab=='손익 계산')profit()}
+function balance(){return '<div class="balance" role="status"><span>남은 이용권</span><strong>'+s.credits+'회</strong></div>'}
+function trialBtn(){return btn(s.trial<0?'무료체험 1일권 신청':s.att[s.trial]?'무료체험 완료':'무료체험 신청 내역','trialOpen()','trial')}
+function pickTrial(day){
+ let rows=[...document.querySelectorAll('#dlg [data-day]')]
+ rows.forEach(x=>x.hidden=day!=='전체'&&x.dataset.day!==day)
+ $('noneFree').hidden=rows.some(x=>!x.hidden)
+}
+function trialOpen(){
+ if(s.trial>=0)return detail(s.trial)
+ const available=events.map((e,i)=>!e.fee&&!s.book.includes(i)&&total(i)<8?'<div data-day="'+e.w+'" class="line">'+btn(date(i)+' · '+e.name,'closePop();detail('+i+',true)','cta')+'</div>':'').join('')
+ pop('무료체험 1일권','<p>처음 한 번, 하루 한 활동을 무료로 만나 보세요. 참가비와 별도 비용 모두 0원입니다. 유료 횟수는 줄지 않아요.</p><p>오후 2시부터 4시까지</p><label>체험 요일 <select onchange="pickTrial(this.value)"><option>전체</option>'+weekdays.map(d=>'<option value="'+d+'">'+d+'요일</option>').join('')+'</select></label><p id="noneFree" hidden>이 요일은 남은 무료체험 자리가 없어요.</p>'+(available||'신청 가능한 체험 일정이 없습니다.'))
+}
+function detail(i,trial=false){
+ const e=events[i],yes=s.book.includes(i),free=yes?s.trial===i:trial,att=s.att[i],can=free||s.credits>0
+ let note=free?'무료체험 1일권 · 총 0원':'이용권 1회 · '+(e.fee?'추가 비용 '+money(e.fee):'추가 비용 없음')
+ let action=att?'':yes?'book('+i+')':!can?"go('이용권')":'book('+i+','+free+')'
+ pop(e.name,'<p>'+date(i)+' 오후 2~4시<br>'+places[e.loc][0]+' 입구 · 정원 8명</p>'+tag(note)+'<p>'+(att?'참여를 마쳤어요.':yes?(free?'취소하면 무료체험을 다시 신청할 수 있어요.':'취소하면 이용권 1회가 돌아와요.'):free?'유료 이용권은 차감되지 않아요.':can?'신청 후 남는 이용권은 '+(s.credits-1)+'회입니다.':'유료 이용권을 충전해 주세요.')+'</p>'+(!yes&&!free&&!e.fee&&s.trial<0?btn('무료체험으로 신청','closePop();detail('+i+',true)','trial'):'')+'<small>체험판에서만 기록됩니다. 출석 전까지 취소할 수 있어요.</small>',action,yes?'신청 취소':free?'무료 신청 확정':can?'신청하기':'이용권 보기')
+}
+function book(i,free=false){
+ if(s.att[i])return
+ let cancel=s.book.includes(i),msg
+ if(cancel){
+  s.book=s.book.filter(x=>x!==i)
+  if(s.trial===i){s.trial=-1;msg='무료체험 신청을 취소했어요.'}else{s.credits++;msg='취소했어요. 1회가 복원됐어요.'}
+ }else{
+  if(total(i)>=8||(free?(s.trial>=0||events[i].fee):s.credits<=0))return
+  if(free)s.trial=i;else s.credits--
+  s.book.push(i);s.book.sort((a,b)=>a-b)
+  msg=free?'무료체험을 신청했어요.':'신청 완료 · 남은 이용권 '+s.credits+'회'
+ }
+ save();render();toast(msg)
+}
+function home(){
+ const next=s.book.find(i=>!s.att[i])
+ return '<div class="hero">'+$('art').innerHTML+'<div><small>광안리점　·　2027년 1월</small><h1>영희님, 이번에는<br>어디로 같이 갈까요?</h1>'+balance()+'<div class="tools">'+btn('활동 고르기 →',"go('활동 신청')")+trialBtn()+'</div></div></div>'+gift()+suggestion()+'<h2>다가오는 약속</h2>'+box(next===undefined?'아직 신청한 활동이 없어요.':'<div class="row"><div>'+tag(date(next)+' 오후 2시')+'<h3>'+events[next].name+(s.trial===next?' · 무료체험':'')+'</h3>'+places[events[next].loc][0]+' 입구</div>'+btn('상세 보기','detail('+next+')')+'</div>')+'<h2>추천 활동</h2>'+btn('추가 비용 없는 활동 보기','showIncluded()','proposal')+'<div class="grid">'+[3,11,18].map(card).join('')+'</div>'
+}
+function suggestion(){return '<div class="tools">'+btn('하고 싶은 활동 제안하기','propose()','proposal')+(s.ideas.length?btn('내 제안 '+s.ideas.length+'건','myIdeas()'):'')+'</div>'}
+function propose(){
+ pop('어떤 활동을 하고 싶으세요?', '<form id="ideaForm"><label>활동 이름 (필수)<input id="ideaTitle" maxlength="45" placeholder="예) 바닷가에서 수채화 그리기" required></label><label>편한 요일 <select id="day"><option>언제든지</option><option>월요일</option><option>화요일</option><option>수요일</option><option>목요일</option><option>금요일</option><option>토요일</option><option>일요일</option></select></label><label>더 하고 싶은 말 (선택)<textarea id="memo" rows="3" maxlength="240" placeholder="희망 장소나 필요한 준비물을 알려 주세요."></textarea></label><small>개인정보는 적지 마세요. 이 기기의 매니저 제안함에서만 확인됩니다.</small><button class="cta">제안 보내기</button></form>')
+ $('ideaForm').onsubmit=e=>{e.preventDefault();const name=$('ideaTitle').value.trim();if(!name){$('ideaTitle').value='';$('ideaTitle').reportValidity();return}
+ s.ideas.unshift({name,day:$('day').value,memo:$('memo').value.trim(),checked:false});save();closePop();render();toast('제안을 기록했어요. 내 제안에서 확인하세요.')}
+}
+function safe(v){let d=document.createElement('div');d.textContent=v;return d.innerHTML}
+function listIdeas(manager){return s.ideas.map((v,i)=>box(tag(v.checked?'확인 완료':'접수')+'<h3>'+safe(v.name)+'</h3>'+safe(v.day)+'<p>'+safe(v.memo)+'</p>'+(manager&&!v.checked?btn('확인 처리','s.ideas['+i+'].checked=true;save();render()','cta'):''))).join('')||'아직 제안이 없습니다.'}
+function ideas(){return '<h1>활동 제안함</h1>'+listIdeas(true)}
+function myIdeas(){pop('내 활동 제안',listIdeas(false))}
+function gift(){return s.gift<0?'':'<h2>가족이 보낸 선물</h2>'+box(plans[s.gift][0]+' · 수락하면 남은 횟수에 더해집니다.<br>'+btn('수락하기','receive()','cta')+btn('거절하기','s.gift=-1;save();render()'))}
+function receive(){if(s.gift<0)return;s.credits+=plans[s.gift][1];s.gift=-1;save();render();toast('선물을 받았어요. 남은 이용권 '+s.credits+'회')}
+function choose(i){let p=plans[i],family=r==='가족'
+ if(family&&s.gift>=0)return pop('수락을 기다리는 선물이 있어요.','회원이 먼저 선물을 확인해 주세요.')
+ pop(family?'영희님께 선물할까요?':'이용권을 충전할까요?',p[0]+' · '+money(p[2])+'<p>'+(family?'회원이 수락하면 잔여 횟수에 더해집니다.':'충전 후 '+(s.credits+p[1])+'회가 됩니다.')+'</p><small>실제 결제 없이 시연용으로만 처리됩니다.</small>',family?'s.gift='+i+';save();go("가족 소식")'.replace('"가족 소식"',"'가족 소식'"):'s.credits+='+p[1]+';save();render();toast(\'충전 완료\')','체험 확정')}
+function pricing(){return '<h1>'+tab+'</h1>'+(r==='회원'?balance()+trialBtn()+gift():'')+'<p>필요한 만큼 충전하고 한 활동에 1회씩 사용하세요. 자동결제는 없습니다. 매주 3회 이상은 이용권만 있으면 됩니다. 추가 비용이 있는 활동은 신청 전에 금액을 확인하세요.</p><div class="grid">'+plans.map(([name,count,price,rate],i)=>box(tag(rate?rate+'% 할인':'기본 요금')+'<h2>'+name+'</h2><div class="price">'+money(price)+'</div>회당 '+money(price/count)+'<small>'+(rate?money(count*40000-price)+' 절약':'한 번씩 자유롭게')+'</small>'+btn(r==='가족'?'선물하기':name+' 충전','choose('+i+')','cta'))).join('')+'</div>'}
+function finance(){return '<h1>월 손익 계산</h1><p>실제 유료 참여 건수 기준 · 회당 8석 · 매니저 2명 × 3시간 · 결제 수수료 3%</p><div class="grid two">'+box(['월 유료 참여 건수','1회 평균 매출 (원)','월 운영 횟수','시간당 인건비 (원)','기타 월 비용 (원)','무료체험 참여 건수'].map((x,i)=>'<label>'+x+'<input type="number" min="0" value="'+nums[i]+'" oninput="nums['+i+']=Number(this.value);profit()"></label>').join(''))+box('<div id="report"></div><div class="tools">'+[480,534,560,620].map(n=>btn(n+'건','nums[0]='+n+';render()')).join('')+'</div><small>선결제한 횟수권 중 실제 이용분만 계산합니다. 무료체험도 한 자리씩 사용합니다. 세금과 초기 개발비는 제외한 추정치입니다.</small>')+'</div>'}
+function profit(){let [n,p,h,w,f,t]=nums,a=n*p,c=h*w*6+a*.03+f,z=a-c,k=Math.ceil((h*w*6+f)/(.97*p));$('report').innerHTML=nums.some(v=>!Number.isSafeInteger(v)||v<0)||!p||!h?'양의 이용료와 회차를 입력하세요.':n+t>h*8?'빈자리가 부족합니다. 회차를 늘려 주세요.':'<h3>월 예상 잔액</h3><output class="'+(z<0?'bad':'')+'">'+money(z)+'</output><hr>유료 이용 매출 '+money(a)+'<br>지출 '+money(c)+'<br>손익분기 유료 '+k+'건<br>남는 좌석 '+(h*8-n-t)+'석'+(k>h*8-t?'<p>만석이어도 손실이 발생합니다.</p>':'')}
+
 render()
 </script></html>
